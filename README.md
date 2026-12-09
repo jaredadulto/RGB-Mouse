@@ -42,6 +42,3 @@ uparrow	Alternate select
 hand	Link select
 person	Person select
 pin	Location select
-Credits
-
-Style inspired by W11 Cursor Light Free by Jepri Creations. Shapes redrawn and recolored in RGB HD as RGB Cursor by José Mauricio Sánchez Reales.
